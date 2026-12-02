@@ -1,0 +1,21 @@
+# Entorno virtual (cada uno crea el suyo)
+venv/
+
+# Dataset (pesa ~150 MB; se descarga de Kaggle)
+data/
+
+# Modelos entrenados y su hash (se generan con entrenar_modelo.py)
+*.pkl
+*.sha256
+
+# Bases de datos (se generan con crear_bd.py y crear_bd_segura.py)
+*.db
+
+# Registros de auditoria
+*.log
+
+# Archivos temporales de Python
+__pycache__/
+
+# Imagenes generadas
+*.png
